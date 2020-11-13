@@ -16,3 +16,12 @@ The quality cluster algorithm (QT) is a clustering method designed by Heyer, Kru
 [3] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC24541/
 
 [4] https://pubmed.ncbi.nlm.nih.gov/10568750/
+
+
+## Contribution
+## Theory
+## Algorithm design
+## Program design
+## Program manual
+## Runtime analysis
+## Conclusion
